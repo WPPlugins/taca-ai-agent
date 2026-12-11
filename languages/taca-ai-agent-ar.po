@@ -1,0 +1,149 @@
+# Arabic translation of TACA – AI Agent for your website.
+# This file is distributed under the same licence as the plugin (GPLv2 or later).
+msgid ""
+msgstr ""
+"Project-Id-Version: TACA – AI Agent for your website 1.0.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"X-Domain: taca-ai-agent\n"
+#, php-format
+msgid "%s plan · active"
+msgstr "خطة %s · مفعّلة"
+
+msgid "7-day free trial"
+msgstr "تجربة مجانية لمدة 7 أيام"
+
+msgid "Add your prices, opening hours and common questions in TACA so the agent answers better."
+msgstr "أضف أسعارك وساعات العمل والأسئلة الشائعة في TACA ليجيب الوكيل بشكل أفضل."
+
+#, php-format
+msgid "Agent: %s"
+msgstr "الوكيل: %s"
+
+msgid "An AI agent that answers your visitors, day and night"
+msgstr "وكيل ذكاء اصطناعي يجيب زوّار موقعك ليلاً ونهاراً"
+
+msgid "Building websites for clients?"
+msgstr "تبني مواقع لعملائك؟"
+
+msgid "Chat on your website"
+msgstr "المحادثة على موقعك"
+
+msgid "Choose a plan"
+msgstr "اختر خطة"
+
+msgid "Connection"
+msgstr "الاتصال"
+
+msgid "Disconnect"
+msgstr "قطع الاتصال"
+
+msgid "Disconnected. The chat is no longer on your website. Your TACA account and agent are kept."
+msgstr "تم قطع الاتصال. لم تعد المحادثة تظهر على موقعك. حسابك ووكيلك في TACA محفوظان."
+
+msgid "Disconnecting removes the chat from this website. Your TACA account, agent and conversations are kept."
+msgstr "قطع الاتصال يزيل المحادثة من هذا الموقع. يبقى حسابك ووكيلك ومحادثاتك في TACA محفوظة."
+
+msgid "Free trial"
+msgstr "تجربة مجانية"
+
+#, php-format
+msgid "Free trial · ends %s"
+msgstr "تجربة مجانية · تنتهي في %s"
+
+msgid "Hide the chat"
+msgstr "إخفاء المحادثة"
+
+msgid "No card needed"
+msgstr "بدون بطاقة"
+
+msgid "Paid"
+msgstr "مدفوعة"
+
+msgid "Privacy"
+msgstr "الخصوصية"
+
+msgid "Ready in about a minute"
+msgstr "جاهز خلال دقيقة تقريباً"
+
+msgid "Setting up your agent… This takes about a minute. This page refreshes by itself."
+msgstr "جارٍ تجهيز وكيلك… يستغرق ذلك دقيقة تقريباً. ستتحدّث هذه الصفحة تلقائياً."
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Show the chat"
+msgstr "إظهار المحادثة"
+
+msgid "Sign in to TACA"
+msgstr "تسجيل الدخول إلى TACA"
+
+msgid "Start free 7-day trial"
+msgstr "ابدأ تجربة مجانية لمدة 7 أيام"
+
+msgid "TACA"
+msgstr "TACA"
+
+msgid "TACA AI Agent"
+msgstr "وكيل TACA الذكي"
+
+msgid "TACA cannot find this agent any more. Disconnect, then connect again."
+msgstr "لم يعد TACA يجد هذا الوكيل. اقطع الاتصال ثم اتصل من جديد."
+
+msgid "TACA could not be reached. Please try again in a moment."
+msgstr "تعذّر الوصول إلى TACA. يرجى المحاولة بعد قليل."
+
+msgid "TACA could not complete the request. Please try again."
+msgstr "تعذّر على TACA إكمال الطلب. يرجى المحاولة مرة أخرى."
+
+msgid "TACA did not return a connection."
+msgstr "لم يُرجِع TACA اتصالاً."
+
+msgid "TACA for agencies"
+msgstr "TACA للوكالات"
+
+msgid "TACA learns from your website and answers visitors in Arabic, English and more. Serious enquiries are passed to you."
+msgstr "يتعلّم TACA من موقعك ويجيب الزوّار بالعربية والإنجليزية ولغات أخرى، ويحوّل إليك الاستفسارات الجادّة."
+
+msgid "Teach your agent in TACA"
+msgstr "درّب وكيلك في TACA"
+
+msgid "Terms"
+msgstr "الشروط"
+
+msgid "The chat is hidden from your website."
+msgstr "المحادثة مخفيّة عن موقعك."
+
+msgid "The chat is on every page of your website."
+msgstr "المحادثة تظهر في كل صفحات موقعك."
+
+msgid "The chat is shown on your website."
+msgstr "المحادثة ظاهرة على موقعك."
+
+msgid "This connection request has expired. Click the button again to connect."
+msgstr "انتهت صلاحية طلب الاتصال. اضغط الزر مرة أخرى للاتصال."
+
+msgid "View your site"
+msgstr "عرض موقعك"
+
+msgid "You are not allowed to do this."
+msgstr "لا تملك صلاحية القيام بذلك."
+
+msgid "You will continue on tootms.com to create your account or sign in, then come back here. Your site address, name, tagline, language, sitemap address and your email (to fill in the form) are sent to TACA when you click."
+msgstr "ستنتقل إلى tootms.com لإنشاء حسابك أو تسجيل الدخول، ثم تعود إلى هنا. عند الضغط يُرسَل إلى TACA عنوان موقعك واسمه ووصفه ولغته وعنوان خريطة الموقع وبريدك الإلكتروني (لتعبئة النموذج)."
+
+msgid "Your agent is not published, so the chat is not on your website. Publish it in your TACA dashboard."
+msgstr "وكيلك غير منشور، لذا لا تظهر المحادثة على موقعك. انشره من لوحة تحكم TACA."
+
+msgid "Your agent is paused. Choose a plan to switch it back on."
+msgstr "وكيلك متوقف مؤقتاً. اختر خطة لإعادة تشغيله."
+
+msgid "Your free trial has ended, so your agent is paused. Choose a plan to switch it back on."
+msgstr "انتهت تجربتك المجانية، لذا توقف وكيلك مؤقتاً. اختر خطة لإعادة تشغيله."
+
+msgid "Your website is connected to TACA."
+msgstr "تم ربط موقعك بـ TACA."
+

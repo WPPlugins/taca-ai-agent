@@ -1,0 +1,21 @@
+/* TACA settings page — TACA colours: accent #12703F, hover #0B5A35, tint #E7F5EC, text #12211A / #5A6175. */
+.taca-wrap { max-width: 760px; }
+.taca-card { background: #fff; border: 1px solid #E4E7EC; border-radius: 12px; padding: 24px 28px; margin: 16px 0; }
+.taca-card h2 { margin-top: 0; color: #12211A; font-size: 1.4em; }
+.taca-card h3 { margin: 18px 0 8px; color: #12211A; }
+.taca-card h3:first-child { margin-top: 0; }
+.taca-card p { color: #3C4257; font-size: 14px; }
+.taca-hero { border-top: 4px solid #12703F; }
+.taca-perks { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 18px; padding: 0; list-style: none; }
+.taca-perks li { background: #E7F5EC; color: #0B5A35; border-radius: 999px; padding: 4px 12px; margin: 0; font-weight: 600; }
+.taca-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 16px 0 8px; }
+.taca-inline-form { display: inline-block; margin: 0; }
+.taca-wrap .button-primary { background: #12703F; border-color: #12703F; }
+.taca-wrap .button-primary:hover, .taca-wrap .button-primary:focus { background: #0B5A35; border-color: #0B5A35; }
+.taca-status { display: inline-block; border-radius: 8px; padding: 6px 12px; font-weight: 600; }
+.taca-status--ok { background: #E7F5EC; color: #0B5A35; }
+.taca-status--info { background: #EAF4FB; color: #1B4F72; }
+.taca-status--warn { background: #FEF5E7; color: #7A4B00; }
+.taca-card--small p { margin-top: 0; }
+.taca-agencies { color: #5A6175; }
+.taca-agencies a, .taca-card a:not(.button) { color: #12703F; }
